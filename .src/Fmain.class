@@ -158,11 +158,13 @@ Public Sub Form_Open()
  Dim ss$DSTSYNC As New String[] 
     
 'IMPOSTA LA DIMENSIONE DELLA FINESTRA IN BASE ALLA RISOLUZIONE DELLO SCHERMO
-   Shell "xrandr --current |grep '*'" To $RISOLUZIONE
-   $RISOLUZIONEX = Val(Str(Right(Left($risoluzione, 7), 4)))
-   $RISOLUZIONEY = Val(Str(Right(Left($risoluzione, 12), 4)))
-   $RISOLUZIONEXMAX = $RISOLUZIONEX
-   $RISOLUZIONEYMAX = $RISOLUZIONEY
+   ' Shell "xrandr --current |grep '*'" To $RISOLUZIONE
+   ' $RISOLUZIONEX = Val(Str(Right(Left($risoluzione, 7), 4)))
+   ' $RISOLUZIONEY = Val(Str(Right(Left($risoluzione, 12), 4)))
+   ' $RISOLUZIONEXMAX = $RISOLUZIONEX
+   ' $RISOLUZIONEYMAX = $RISOLUZIONEY
+   $RISOLUZIONEXMAX = Desktop.W
+   $RISOLUZIONEYMAX = Desktop.H
    If Exist(User.Home &/ ".config/dnfdrake/memosize") Then
       LOADSIZE     
    Endif
@@ -198,7 +200,6 @@ Public Sub Form_Open()
       Mkdir "/tmp/dnfdrake/"
       Wait 0.2
    Endif  
-
 'lettura della lingua di sistema e gestione test nuove lingue**********************
 'SE SI STA TESTANDO UNA LINGUA ESEGUE QUESTO***************************************
  If txtlang.Text = "**"
@@ -517,7 +518,7 @@ LOADCOMBOTIPO
      Next
    flTTP.Close
 'TEMA DELLE ICONE**************************************************************      
-  If Not Exist(User.Home &/ "/.config/dnfdrake/themes") Then 
+  If Not Exist(User.Home &/ "/.config/dnfdrake/themes") Then
      Dim iTEMA As Integer = Message.Question($TEMAASK, "Oxygen", "Breeze", "Breeze Dark")
       If (iTEMA = 1) Then
          File.Save(User.Home &/ "/.config/dnfdrake/themes", "Oxygen")
@@ -3691,32 +3692,35 @@ Public Sub SELECTIONVIEW()
   Endif
 End 
 Public Sub LOADLOGO()
-   If InStr($DISTRO, "OpenMandriva", 0, gb.IgnoreCase) Then
+  If InStr($DISTRO, "OpenMandriva", 0, gb.IgnoreCase) Then
     If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
-            PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/OMA.png")
-         Else If $THEMES = "BreezeDark"
-            PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/OMA-BD.png")   
-         Endif
-  Else 
-      If InStr($DISTRO, "ROSA", 0, gb.IgnoreCase) Then 
-        If $LANG = "ru_RU" Then
-          If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
-              PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/POCA.png")   
-           Else If $THEMES = "BreezeDark"
-              PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/POCA-BD.png")   
-           Endif
-        Else  
-          If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
-                PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/ROSA.png")   
-           Else If $THEMES = "BreezeDark"
-                PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/ROSA-BD.png")   
-           Endif 
-        Endif
-      Else 
-         PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/LINUX.png")
+        PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/OMA.png")
+    Else If $THEMES = "BreezeDark"
+        PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/OMA-BD.png")   
+    Endif
+  Else If InStr($DISTRO, "ROSA", 0, gb.IgnoreCase) Then 
+    If $LANG = "ru_RU" Then
+      If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
+         PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/POCA.png")   
+      Else If $THEMES = "BreezeDark"
+         PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/POCA-BD.png")   
       Endif
+    Else  
+      If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
+         PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/ROSA.png")   
+      Else If $THEMES = "BreezeDark"
+         PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/ROSA-BD.png")   
+      Endif 
+    Endif
+  Else If InStr($DISTRO, "openmamba", 0, gb.IgnoreCase) Then
+    If $THEMES = "Oxygen" Or If $THEMES = "Breeze" Then
+       PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/MAMBA.png")
+    Else If $THEMES = "BreezeDark"
+       PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/MAMBA-BD.png")
+    Endif     
+  Else 
+    PICLOGODISTRO.Picture = Picture.Load("/usr/share/dnfdrake/LINUX.png")
   Endif     
-   
 End
 Public Sub LOADDNF5()
   
@@ -3757,7 +3761,8 @@ Public Sub USERDEFAULTCHECK()
           TimerUPLISTE.Delay = 500
           TimerUPLISTE.Enabled = True
        Endif
-     Endif     
+     Endif  
+     
   Endif
   
 End
@@ -3787,9 +3792,15 @@ Public Sub LOADSIZE()
       If $RISOLUZIONEX < 1280 Then
          $RISOLUZIONEX = 1280 
       Endif
+      If $RISOLUZIONEX > Desktop.W Then
+         $RISOLUZIONEX = Desktop.W
+      Endif
       $RISOLUZIONEY = Replace(ss$SIZE[3], "_", " ")
       If $RISOLUZIONEY < 500 Then
          $RISOLUZIONEY = 500
+      Endif
+      If $RISOLUZIONEY > Desktop.H Then
+         $RISOLUZIONEY = Desktop.H
       Endif
       If BTNFULLSCREEN.Visible = True
          BTNFULLSCREEN_Click

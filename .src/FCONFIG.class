@@ -43,6 +43,7 @@ Public Sub Form_Open()
         'Fmain.$ROOTMODE = 1
         If Fmain.txtlang.Text = "RU" Then
            CMBUSERDEFAULT.X = CMBUSERDEFAULT.x + 40
+           CHKSYNCTHEME.Font.Size = 7
         Endif
         If Fmain.$ROOTMODE = 1 Then
            USERDEFAULTCHECK  
@@ -98,6 +99,15 @@ Public Sub Form_Open()
         Else 
           CMBCOLORTEXTCONSOLE.Index = 0    
         Endif
+      If FMAIN.$ROOTMODE = 0
+        CHKSYNCTHEME.Enabled = False
+      Else   
+        If Exist(User.Home & "/.config/dnfdrake/synctheme") Then 
+           CHKSYNCTHEME.Value = True
+        Else 
+           CHKSYNCTHEME.Value = False
+        Endif
+      Endif 
 End
 Public Sub Form_KeyPress()
   If Key.Code = Key.Space Then
@@ -131,7 +141,7 @@ End
 Public Sub BTNOK_Click()
  BTNOK.Enabled = False
  If Not Exist(User.Home &/ ".config/dnfdrake/dnfdrake-COMMAND") Then
- File.Save(User.Home &/ "/.config/dnfdrake/dnfdrake-COMMAND", "")
+    File.Save(User.Home &/ "/.config/dnfdrake/dnfdrake-COMMAND", "")
  Endif 
   Dim fl As File
    fl = Open User.Home &/ "/.config/dnfdrake/dnfdrake-COMMAND" For Create
@@ -180,6 +190,26 @@ Public Sub BTNOK_Click()
   
 '*********************************************************************************************  
   File.save(User.Home & "/.config/dnfdrake/userdefault", CMBUSERDEFAULT.Text)
+  
+'*********************************************************************************************
+    If Fmain.$ROOTMODE = 1 Then
+      If CHKSYNCTHEME.Value = True Then
+  'QUESTI COMANDI CREANO DEI LINK SIMBOLICI PER FAR AVERE ALLE APP AVVIATE DA ROOT LO STESSO ASPETTO DI QUELLE AVVIATE DA UTENTE
+         Shell "sudo mkdir -p /root/.config/gtk-3.0 /root/.config/gtk-4.0"
+         Shell "sudo ln -sf /home/" & Fmain.$USERDEFAULT & "/.config/kdeglobals /root/.config/kdeglobals"
+         Shell "sudo ln -sf /home/" & Fmain.$USERDEFAULT & "/.config/gtk-3.0/settings.ini /root/.config/gtk-3.0/settings.ini"
+         Shell "sudo ln -sf/home/" & Fmain.$USERDEFAULT & "/.config/gtk-4.0/settings.ini /root/.config/gtk-4.0/settings.ini"  
+         File.Save(User.Home &/ "/.config/dnfdrake/synctheme", "")
+      Else 
+         Try Kill "/root/.config/kdeglobals"
+         Try Kill "/root/.config/gtk-3.0/settings.ini"
+         Try Kill "/root/.config/gtk-4.0/settings.ini"
+         Try Kill "/root/.config/dnfdrake/synctheme"
+      Endif
+   
+    Endif
+ 
+ '*****************************************************************************************************************************  
   
 '*********************************************************************************************
   If CMBCOLORTEXTCONSOLE.Index = 0 Then

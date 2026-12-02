@@ -141,4 +141,13 @@
     MoveScaled(4.8571,82.5714,16.5714,3.4286)
     List = [("Default"), ("Green"), ("Red"), ("Blue")]
   }
+  { Label5 Label
+    MoveScaled(47,82,36,4)
+    Border = Border.Plain
+    BorderRadius = 12
+  }
+  { CHKSYNCTHEME CheckBox
+    MoveScaled(48,82,34,4)
+    Text = ("Sync with user theme")
+  }
 }

@@ -1,9 +1,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: dnfdrake 3.21.6\n"
-"POT-Creation-Date: 2026-06-17 12:24 UTC\n"
-"PO-Revision-Date: 2026-06-17 12:25 UTC\n"
+"Project-Id-Version: dnfdrake 3.22.2\n"
+"POT-Creation-Date: 2026-11-29 16:13 UTC\n"
+"PO-Revision-Date: 2026-12-02 21:59 UTC\n"
 "Last-Translator: mauro <mauro@EVA-ROSA>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
@@ -25,135 +25,139 @@ msgstr ""
 msgid "DistroSync command"
 msgstr ""
 
-#: FCONFIG.class:68
+#: FCONFIG.class:69
 msgid "Function Disable in UserMode"
 msgstr "Funzione Disabilitata in UserMode"
 
-#: FCONFIG.class:188
+#: FCONFIG.class:231
 msgid " Restart DnfDrake For the changes To be applied "
 msgstr ""
 
-#: FCONFIG.class:248 Fmain.class:3750
+#: FCONFIG.class:291 Fmain.class:3754
 msgid "cat /etc/passwd | grep /home | cut -d: -f1"
 msgstr ""
 
-#: FCONFIG.form:59
+#: FCONFIG.form:61
 msgid "Install command"
 msgstr ""
 
-#: FCONFIG.form:71
+#: FCONFIG.form:73
 msgid "Uninstall command"
 msgstr ""
 
-#: FCONFIG.form:80 FSELECTION.form:25 FUPDATERESUME.form:32
+#: FCONFIG.form:82 FSELECTION.form:25 FUPDATERESUME.form:32
 msgid "Close"
 msgstr "&Chiudi"
 
-#: FCONFIG.form:85
+#: FCONFIG.form:87
 msgid "Apply"
 msgstr ""
 
-#: FCONFIG.form:90
+#: FCONFIG.form:92
 msgid "Reset Default"
 msgstr ""
 
-#: FCONFIG.form:98
+#: FCONFIG.form:100
 msgid "Update PKG command"
 msgstr ""
 
-#: FCONFIG.form:110
+#: FCONFIG.form:112
 msgid "Update SYS command"
 msgstr ""
 
-#: FCONFIG.form:118
+#: FCONFIG.form:120
 msgid "Downgrade command"
 msgstr ""
 
-#: FCONFIG.form:130
+#: FCONFIG.form:132
 msgid "Custom command"
 msgstr ""
 
-#: FCONFIG.form:139
+#: FCONFIG.form:141
 msgid "  Color text active"
 msgstr ""
 
-#: FCONFIG.form:147
+#: FCONFIG.form:149
 msgid "Reinstall command"
 msgstr ""
 
-#: FCONFIG.form:162
+#: FCONFIG.form:164
 msgid "Save Log"
 msgstr ""
 
-#: FCONFIG.form:168
+#: FCONFIG.form:170
 msgid "Secure Mode"
 msgstr ""
 
-#: FCONFIG.form:173
+#: FCONFIG.form:175
 msgid "Delete Log after                 days"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "15"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "180"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "30"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "365"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "5"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "60"
 msgstr ""
 
-#: FCONFIG.form:179
+#: FCONFIG.form:181
 msgid "90"
 msgstr ""
 
-#: FCONFIG.form:186
+#: FCONFIG.form:188
 msgid "Default user of system:                                        User home dir: "
 msgstr ""
 
-#: FCONFIG.form:197
+#: FCONFIG.form:199
 msgid "                                 Color font console"
 msgstr "                                 Colore font console"
 
-#: FCONFIG.form:202
+#: FCONFIG.form:204
 msgid "Blue"
 msgstr ""
 
-#: FCONFIG.form:202
+#: FCONFIG.form:204
 msgid "Default"
 msgstr ""
 
-#: FCONFIG.form:202
+#: FCONFIG.form:204
 msgid "Green"
 msgstr ""
 
-#: FCONFIG.form:202
+#: FCONFIG.form:204
 msgid "Red"
 msgstr ""
+
+#: FCONFIG.form:215
+msgid "Sync with user theme"
+msgstr "Sincronizza col tema utente"
 
 #: FERROR.form:17
 msgid "Dnf Clean Pkg"
 msgstr ""
 
-#: FERROR.form:31
+#: FERROR.form:32
 msgid "DnfDrake have detected an error. Details:"
 msgstr "DnfDrake ha rilevato una errore. Dettagli:"
 
-#: FERROR.form:37
+#: FERROR.form:38
 msgid "Retry"
 msgstr "Riprova"
 
@@ -165,19 +169,19 @@ msgstr ""
 msgid "Draketray is not running"
 msgstr ""
 
-#: FEXTRA.class:180 Fmain.class:776
+#: FEXTRA.class:180 Fmain.class:777
 msgid "readlink /bin/dnf"
 msgstr ""
 
-#: FEXTRA.class:417 Fmain.class:3729
+#: FEXTRA.class:426 Fmain.class:3733
 msgid "rm -f /bin/dnf"
 msgstr ""
 
-#: FEXTRA.class:418 Fmain.class:3730
+#: FEXTRA.class:427 Fmain.class:3734
 msgid "ln -s /bin/dnf5  /bin/dnf "
 msgstr ""
 
-#: FEXTRA.class:425 Fmain.class:3735
+#: FEXTRA.class:434 Fmain.class:3739
 msgid "ln -s /bin/dnf-3  /bin/dnf "
 msgstr ""
 
@@ -365,37 +369,37 @@ msgstr "Quale utente usi di solito?"
 msgid "Ok"
 msgstr ""
 
-#: Fmain.class:736
+#: Fmain.class:737
 msgid "DnfDrake was started in user mode. To work correctly it should be started as superuser. Continue anyway?"
 msgstr "DnfDrake è stato avviato in UserMode. Per lavorare correttamente deve essere avviato come superutente. Continuare ugualmente?"
 
-#: Fmain.class:1025
+#: Fmain.class:1026
 msgid "Execution!"
 msgstr "Esecuzione!"
 
-#: Fmain.class:1301
+#: Fmain.class:1302
 msgid "rm -f /tmp/draketray/locktray"
 msgstr ""
 
-#: Fmain.class:1634
+#: Fmain.class:1635
 msgid ""
 "It seems that you are select many packages at the same time, this can cause errors, to avoid this DnfDrake has created a temporary list for installation!\n"
 " It is recommended to use 'Update Sys' or 'Distro Sync' button!"
 msgstr "Sembra che tu stia selezionando molti pacchetti contemporaneamente, questo può causare errori, per evitarlo DnfDrake ha creato un elenco temporaneo per l'installazione! Si consiglia di utilizzare il pulsante 'Aggiorna sistema' o 'Sincronizzazione distribuzione'!"
 
-#: Fmain.class:1635
+#: Fmain.class:1636
 msgid "Continues"
 msgstr "&Continua"
 
-#: Fmain.class:1635
+#: Fmain.class:1636
 msgid "Stop"
 msgstr "&Interrompi"
 
-#: Fmain.class:3608
+#: Fmain.class:3609
 msgid "/usr/bin/draketray.gambas"
 msgstr ""
 
-#: Fmain.class:3649
+#: Fmain.class:3650
 msgid "rm -f /tmp/dnfdrake/locktray"
 msgstr ""
 

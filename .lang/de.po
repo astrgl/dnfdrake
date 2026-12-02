@@ -1,0 +1,499 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: dnfdrake 3.21.6\n"
+"PO-Revision-Date: 2026-06-17 12:26 UTC\n"
+"Last-Translator: mauro <mauro@EVA-ROSA>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: Fmain.class:3608
+msgid "/usr/bin/draketray.gambas"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "5"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "15"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "30"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "60"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "90"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "180"
+msgstr ""
+
+#: FCONFIG.form:179
+msgid "365"
+msgstr ""
+
+#: Fmain.form:477
+msgid "Add"
+msgstr ""
+
+#: FCONFIG.form:85
+msgid "Apply"
+msgstr ""
+
+#: Fmain.form:579
+msgid "Autoremove"
+msgstr ""
+
+#: FCONFIG.form:202
+msgid "Blue"
+msgstr ""
+
+#: FEXTRA.form:177
+msgid "Breeze"
+msgstr ""
+
+#: FEXTRA.form:177
+msgid "Breeze Dark"
+msgstr ""
+
+#: FCONFIG.class:248 Fmain.class:3750
+msgid "cat /etc/passwd | grep /home | cut -d: -f1"
+msgstr ""
+
+#: FEXTRA.form:106
+msgid "Check Updates"
+msgstr ""
+
+#: Fmain.form:477
+msgid "Clear"
+msgstr ""
+
+#: FCONFIG.form:80 FSELECTION.form:25 FUPDATERESUME.form:32
+msgid "Close"
+msgstr ""
+
+#: FCONFIG.form:197
+msgid "                                 Color font console"
+msgstr ""
+
+#: FCONFIG.form:139
+msgid "  Color text active"
+msgstr ""
+
+#: Fmain.class:1635
+msgid "Continues"
+msgstr "Fortsetzung"
+
+#: Fmain.form:321
+msgid "Create a list of packages to install"
+msgstr ""
+
+#: Fmain.form:200
+msgid "CTRL-C"
+msgstr ""
+
+#: Fmain.form:208
+msgid "CTRL-Z"
+msgstr ""
+
+#: FCONFIG.form:130
+msgid "Custom command"
+msgstr ""
+
+#: FCONFIG.form:202
+msgid "Default"
+msgstr ""
+
+#: FCONFIG.form:186
+msgid "Default user of system:                                        User home dir: "
+msgstr ""
+
+#: Fmain.form:477
+msgid "Delete"
+msgstr ""
+
+#: FCONFIG.form:173
+msgid "Delete Log after                 days"
+msgstr ""
+
+#: FMYREPO.form:42
+msgid "Details"
+msgstr ""
+
+#: FEXTRA.form:151
+msgid "Disable suspend during updates"
+msgstr ""
+
+#: Fmain.form:487
+msgid "Distro Sync"
+msgstr ""
+
+#: Fmain.form:488
+msgid "      Distro Sync"
+msgstr ""
+
+#: FEXTRA.form:132
+msgid "DistroSync (Rome-Cooker-Rosa)"
+msgstr ""
+
+#: FCONFIG.class:36
+msgid "DistroSync command"
+msgstr ""
+
+#: Fmain.form:508
+msgid "Dnf Clean Cache"
+msgstr ""
+
+#: FERROR.form:17
+msgid "Dnf Clean Pkg"
+msgstr ""
+
+#: .project:1 Fmain.form:103
+msgid "DnfDrake"
+msgstr ""
+
+#: FRUN.form:11
+msgid "DnfDrake, Please  Wait."
+msgstr ""
+
+#: FUPDATERESUME.form:17
+msgid "DnfDrake detected a previous update session, what do you want to do?"
+msgstr ""
+
+#: .project:2
+msgid "DnfDrake è un frontend a Dnf.\n\nTutto è iniziato partendo dalla base del programma di esempio Console per Gambas di Princeton"
+msgstr ""
+
+#: FERROR.form:31
+msgid "DnfDrake have detected an error. Details:"
+msgstr ""
+
+#: Fmain.class:736
+msgid "DnfDrake was started in user mode. To work correctly it should be started as superuser. Continue anyway?"
+msgstr ""
+
+#: Fmain.form:440
+msgid "Double click for search package"
+msgstr ""
+
+#: Fmain.form:420
+msgid "Double click to search for packages"
+msgstr ""
+
+#: FCONFIG.form:118
+msgid "Downgrade command"
+msgstr ""
+
+#: FEXTRA.form:120
+msgid "DrakeTray Config"
+msgstr ""
+
+#: FEXTRA.form:190
+msgid "Easy Password"
+msgstr ""
+
+#: FMYREPO.form:108
+msgid "Enabled"
+msgstr ""
+
+#: FMYREPO.form:158
+msgid " Enabled"
+msgstr ""
+
+#: Fmain.form:564
+msgid "Exclude  "
+msgstr ""
+
+#: Fmain.class:1025
+msgid "Execution!"
+msgstr ""
+
+#: FGEOMETRY.form:26
+msgid "Exit"
+msgstr ""
+
+#: Fmain.form:237
+msgid "EXP1"
+msgstr ""
+
+#: Fmain.form:291
+msgid "EXP2"
+msgstr ""
+
+#: FEXTRA.form:96
+msgid "  Extra Option"
+msgstr ""
+
+#: FEXTRA.form:55
+msgid "EXTRA OPTIONS"
+msgstr ""
+
+#: FCONFIG.class:68
+msgid "Function Disable in UserMode"
+msgstr ""
+
+#: FMYREPO.form:113
+msgid "GPG"
+msgstr ""
+
+#: FCONFIG.form:202
+msgid "Green"
+msgstr ""
+
+#: Fmain.form:676
+msgid "Group"
+msgstr ""
+
+#: FEXTRA.form:146
+msgid "Ignore Case"
+msgstr ""
+
+#: FEXTRA.form:88
+msgid "  Install/Uninstall"
+msgstr ""
+
+#: FCONFIG.form:59
+msgid "Install command"
+msgstr ""
+
+#: FINSTALL.form:12
+msgid "Install Package"
+msgstr ""
+
+#: FEXTRA.form:185
+msgid "Interface"
+msgstr ""
+
+#: Fmain.class:1634
+msgid "It seems that you are select many packages at the same time, this can cause errors, to avoid this DnfDrake has created a temporary list for installation!\n It is recommended to use 'Update Sys' or 'Distro Sync' button!"
+msgstr "Es scheint, als ob Sie zu viele Pakete gleichzeitig auswählen. Dies kann zu Fehlern führen. Um dies zu vermeiden, hat DnfDrake eine temporäre Installationsliste erstellt! Es wird empfohlen, die Schaltfläche „System aktualisieren“ oder „Distribution Synchronisierung“ zu verwenden!"
+
+#: Fmain.form:477
+msgid "List"
+msgstr ""
+
+#: FEXTRA.class:425 Fmain.class:3735
+msgid "ln -s /bin/dnf-3  /bin/dnf "
+msgstr ""
+
+#: FEXTRA.class:418 Fmain.class:3730
+msgid "ln -s /bin/dnf5  /bin/dnf "
+msgstr ""
+
+#: Fmain.form:497
+msgid "Log"
+msgstr ""
+
+#: FGEOMETRY.form:64
+msgid "Max window size possible"
+msgstr ""
+
+#: Fmain.form:126
+msgid "MONITOR"
+msgstr ""
+
+#: Fmain.form:574
+msgid "MyRepo"
+msgstr ""
+
+#: FMYREPO.form:33
+msgid "My Repo Creator!"
+msgstr ""
+
+#: FMYREPO.form:151
+msgid "MyRepoList"
+msgstr ""
+
+#: FEXTRA.form:163
+msgid "NoDeps"
+msgstr ""
+
+#: Fmain.form:621
+msgid "Nodeps"
+msgstr ""
+
+#: Fmain.form:554
+msgid "None"
+msgstr ""
+
+#: FSELECTION.form:20
+msgid "OK"
+msgstr ""
+
+#: FUSERDEFAULT.form:25
+msgid "Ok"
+msgstr ""
+
+#: FEXTRA.form:177
+msgid "Oxygen"
+msgstr ""
+
+#: Fmain.form:545
+msgid " Package List:"
+msgstr ""
+
+#: FLOADLISTE.form:19
+msgid "Preparazione Liste Pacchetti"
+msgstr ""
+
+#: FEXTRA.class:180 Fmain.class:776
+msgid "readlink /bin/dnf"
+msgstr ""
+
+#: FCONFIG.form:202
+msgid "Red"
+msgstr ""
+
+#: FCONFIG.form:147
+msgid "Reinstall command"
+msgstr ""
+
+#: FMYREPO.form:118
+msgid "Remote"
+msgstr ""
+
+#: Fmain.form:521
+msgid "Replay Last Log or view package list"
+msgstr ""
+
+#: FCONFIG.form:90
+msgid "Reset Default"
+msgstr ""
+
+#: FCONFIG.class:188
+msgid " Restart DnfDrake For the changes To be applied "
+msgstr ""
+
+#: FUPDATERESUME.form:22
+msgid "Resume"
+msgstr ""
+
+#: FERROR.form:37
+msgid "Retry"
+msgstr ""
+
+#: FUPDATERESUME.form:27
+msgid "Reupdate"
+msgstr ""
+
+#: Fmain.form:666
+msgid "Ridimensione e posiziona la finestra"
+msgstr ""
+
+#: FEXTRA.class:417 Fmain.class:3729
+msgid "rm -f /bin/dnf"
+msgstr ""
+
+#: Fmain.class:3649
+msgid "rm -f /tmp/dnfdrake/locktray"
+msgstr ""
+
+#: Fmain.class:1301
+msgid "rm -f /tmp/draketray/locktray"
+msgstr ""
+
+#: FEXTRA.form:112
+msgid "Run on Startup"
+msgstr ""
+
+#: FCONFIG.form:162
+msgid "Save Log"
+msgstr ""
+
+#: FEXTRA.form:80
+msgid "  Search"
+msgstr ""
+
+#: FEXTRA.form:125
+msgid "Search Offline"
+msgstr ""
+
+#: FCONFIG.form:168
+msgid "Secure Mode"
+msgstr ""
+
+#: FSELECTION.form:10
+msgid "Selection"
+msgstr ""
+
+#: FEXTRA.form:72
+msgid "showduplicate"
+msgstr ""
+
+#: FLOADLISTE.form:36
+msgid "Skip"
+msgstr ""
+
+#: FGEOMETRY.form:69
+msgid "Standard size window 1366X768"
+msgstr ""
+
+#: Fmain.class:1635
+msgid "Stop"
+msgstr ""
+
+#: FMYREPO.form:50
+msgid "Summary"
+msgstr ""
+
+#: Fmain.form:592
+msgid "     Suspend"
+msgstr ""
+
+#: FEXTRA.form:170
+msgid "Themes:                                         Default Search:"
+msgstr ""
+
+#: Fmain.form:661
+msgid "Type your choice!"
+msgstr ""
+
+#: FCONFIG.form:71
+msgid "Uninstall command"
+msgstr ""
+
+#: FCONFIG.form:98
+msgid "Update PKG command"
+msgstr ""
+
+#: FCONFIG.form:110
+msgid "Update SYS command"
+msgstr ""
+
+#: Fmain.form:303
+msgid "US"
+msgstr ""
+
+#: FEXTRA.form:197
+msgid "Use DNF5"
+msgstr ""
+
+#: FEXTRA.form:131
+msgid "Use for Rome - Cooker - Rosa "
+msgstr ""
+
+#: FEXTRA.form:141
+msgid "Verbose Mode"
+msgstr ""
+
+#: FUSERDEFAULT.form:16
+msgid "Which is the default user?"
+msgstr "Welcher Benutzer ist standardmäßig ausgewählt?"
+
+#: FGEOMETRY.form:47
+msgid "Window position      X                    Y                    pixel"
+msgstr ""
+
+#: FGEOMETRY.form:21
+msgid "Window size                                   X                     pixel"
+msgstr ""
+

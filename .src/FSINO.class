@@ -6,7 +6,7 @@
  Public $SECURE As Integer
 
 Public Sub Form_Open()
-
+ Me.Icon = Picture.Load("dnfdrake.svg") 
  'pulsanti
  Dim flBTN As File  
  Dim jBTN As Byte

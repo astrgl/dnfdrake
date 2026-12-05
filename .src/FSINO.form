@@ -3,7 +3,6 @@
 { Form Form
   Move(0,0,406,84)
   #Scaled = False
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   Opacity = 95
   { BTNSI Button

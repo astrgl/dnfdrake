@@ -3,7 +3,6 @@
 { Form Form
   MoveScaled(142.8571,114.2857,38,15)
   Text = ("Selection")
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { TXTSELECTION TextBox
     MoveScaled(1,2,36,4)

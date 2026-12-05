@@ -2,6 +2,7 @@
 
 
 Public Sub Form_Open()
+  Me.Icon = Picture.Load("dnfdrake.svg")   
   Dim s As String
   Dim t As Stream
   Dim p As Integer

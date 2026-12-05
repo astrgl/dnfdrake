@@ -3,7 +3,6 @@
 { Form Form
   MoveScaled(0,0,96,11)
   Text = ("Install Package")
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   AutoResize = True
   { TXTRPMPATH Label

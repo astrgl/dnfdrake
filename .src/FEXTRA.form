@@ -2,7 +2,6 @@
 
 { Form Form
   MoveScaled(0,0,64,86)
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { Label5 Label
     MoveScaled(2,65.4286,60,13)

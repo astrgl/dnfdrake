@@ -5,7 +5,6 @@
   #Scaled = False
   Enabled = False
   Text = ("DnfDrake")
-  Icon = Picture["dnfdrake.png"]
   Resizable = False
   { Label2 Label
     Move(312,74,236,35)

@@ -3,7 +3,7 @@
 Public $SECURE As Integer
 
 Public Sub Form_Open()
-
+ Me.Icon = Picture.Load("dnfdrake.svg") 
  Dim flBTN As File  
  Dim jBTN As Byte
  Dim s$BTN As String

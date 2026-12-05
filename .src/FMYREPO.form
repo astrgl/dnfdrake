@@ -3,7 +3,6 @@
 { Form Form
   MoveScaled(0,0,63,86)
   Text = ("My Repo Creator!")
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { LabelName4 Label
     MoveScaled(2,47,59,37)

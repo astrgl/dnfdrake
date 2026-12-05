@@ -9,6 +9,7 @@ Public $CONNECTION As Integer       'STATO CONNESSIONE INTERNET 0=DISCONNESSO 1=
 'Public $MSGCONNECTION As String     'MESSAGGIO DI CONNESSIONE NON DISPONIBILE
 
 Public Sub Form_Open()
+ Me.Icon = Picture.Load("dnfdrake.svg") 
  Dim flTTP As File  
  Dim jTTP As Byte
  Dim s$TTP As String

@@ -1,7 +1,7 @@
 ' Gambas class file
 
 Public Sub Form_Open()
-
+Me.Icon = Picture.Load("dnfdrake.svg")
 BTNCLOSE.Text = Fmain.Btnclose.Text
 TextArea1.Text = File.Load("/usr/share/dnfdrake/dnfdrake-ABOUT-" & Fmain.$LANG)
 Fmain.Enabled = False

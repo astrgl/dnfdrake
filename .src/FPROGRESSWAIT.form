@@ -3,7 +3,6 @@
 { Form Form
   Move(0,0,672,105)
   #Scaled = False
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { ProgressBar1 ProgressBar
     Move(14,30,644,7)

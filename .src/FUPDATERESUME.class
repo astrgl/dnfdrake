@@ -4,7 +4,7 @@
 Public $SECURE As Integer
 
 Public Sub Form_Open()
-
+ Me.Icon = Picture.Load("dnfdrake.svg") 
   If Fmain.$SECUREMODE = "SECURE" Then
     Fmain.Enabled = False    
   Endif

@@ -16,20 +16,4 @@
 #  You should have received a copy of the GNU General Public License
 #  along with DnfDrake.  If not, see <http://www.gnu.org/licenses/>.
 
-#CORREGGE LA DIMENSIONE REALE DELLO SCHEMO
-if [ -n "$PKEXEC_UID" ]; then
-    [ -z "$XDG_RUNTIME_DIR" ] && export XDG_RUNTIME_DIR="/run/user/$PKEXEC_UID"
-    USER_PID=$(pgrep -u "$PKEXEC_UID" -n plasmashell || pgrep -u "$PKEXEC_UID" -n kwin_wayland || pgrep -u "$PKEXEC_UID" -n kwin_x11)
-    if [ -n "$USER_PID" ] && [ -r "/proc/$USER_PID/environ" ]; then
-        eval "$(tr '\0' '\n' < "/proc/$USER_PID/environ" | grep -E '^(DISPLAY|WAYLAND_DISPLAY|XDG_RUNTIME_DIR)=' | sed 's/^/export /')"
-    fi
-fi
-#******************************************
-
-exec /usr/bin/env \
-  DISPLAY="$DISPLAY" \
-  WAYLAND_DISPLAY="$WAYLAND_DISPLAY" \
-  XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" \
-  QT_QPA_PLATFORMTHEME=kde \
-  GB_GUI=qt6 \
-  /usr/bin/dnfdrake.gambas "$@"
+pkexec /usr/bin/dnfdrake-run "$@"

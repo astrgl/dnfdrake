@@ -4,7 +4,7 @@ $RETRY As String
 Public $SECURE As Integer
 
 Public Sub Form_Open()
-  
+  Me.Icon = Picture.Load("dnfdrake.svg")
   BTNCLOSE.Text = Fmain.Btnclose.Text
   If FUPDATERESUME.Visible = True Then
     Me.Close

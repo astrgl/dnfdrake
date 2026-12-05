@@ -2,7 +2,6 @@
 
 { Form Form
   MoveScaled(0,0,83,92)
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { LSTPKG ListView
     MoveScaled(3,3,77,81)

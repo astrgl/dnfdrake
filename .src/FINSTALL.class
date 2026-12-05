@@ -6,7 +6,7 @@ Public $SECURE As Integer
 Public $NAMEPGK As String
 
 Public Sub Form_Open()
-
+ Me.Icon = Picture.Load("dnfdrake.svg") 
  Dim flTTP As File  
  Dim jTTP As Byte
  Dim s$TTP As String

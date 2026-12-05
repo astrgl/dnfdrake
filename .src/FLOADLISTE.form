@@ -4,7 +4,6 @@
   Move(0,0,672,91)
   #Scaled = False
   Mouse = Cursor.Wait
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   Opacity = 95
   { TXTSTATO Label

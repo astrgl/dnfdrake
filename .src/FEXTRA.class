@@ -6,6 +6,7 @@ Public $CONFIGDRAKETRAY As Integer
 
 
 Public Sub Form_Open()
+ Me.Icon = Picture.Load("dnfdrake.svg") 
  Dim flTTP As File  
  Dim jTTP As Byte
  Dim s$TTP As String
@@ -490,5 +491,11 @@ Public Sub CHKNODEPS_Click()
 End
 
 Public Sub CHKOFFLINE_Click()
+
+End
+
+Public Sub Label1_MouseDown()
+
+  
 
 End

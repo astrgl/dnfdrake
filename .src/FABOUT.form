@@ -2,7 +2,6 @@
 
 { Form Form
   MoveScaled(0,0,63,76)
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { TextArea1 TextArea
     MoveScaled(5.5714,8,52,62)

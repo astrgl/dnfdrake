@@ -3,7 +3,6 @@
 { Form Form
   Move(0,0,420,105)
   #Scaled = False
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { BTNVIEWPW Button
     Move(308,14,42,28)

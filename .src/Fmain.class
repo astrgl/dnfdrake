@@ -156,6 +156,7 @@ Public Sub Form_Open()
  Dim jDSTSYNC As Byte
  Dim s$DSTSYNC As String
  Dim ss$DSTSYNC As New String[] 
+ Me.Icon = Picture.Load("dnfdrake.svg")
     
 'IMPOSTA LA DIMENSIONE DELLA FINESTRA IN BASE ALLA RISOLUZIONE DELLO SCHERMO
    ' Shell "xrandr --current |grep '*'" To $RISOLUZIONE
@@ -706,6 +707,9 @@ $VERBOSE = " | tee "
       btncerca_Click
       BTNTABAVIABLE_Click
       Shell "rm -f /tmp/flatdrake/flatsearchtmp"
+      If Fmain.Enabled = False Then
+         Fmain.Enabled = True
+      Endif
    Endif
    
 'COMANDI CON OPZIONE NODEPS**********************************************************************

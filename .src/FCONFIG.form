@@ -2,7 +2,6 @@
 
 { Form Form
   MoveScaled(0,0,87,95.7143)
-  Icon = Picture["dnfdrake.svg"]
   { Label3 Label
     MoveScaled(47,71,36,4)
     Border = Border.Plain

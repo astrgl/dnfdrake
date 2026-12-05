@@ -2,7 +2,6 @@
 
 { Form Form
   MoveScaled(0,0,83,92)
-  Icon = Picture["dnfdrake.svg"]
   Resizable = False
   { BTNCLOSE Button
     MoveScaled(61,86,15.7143,4)

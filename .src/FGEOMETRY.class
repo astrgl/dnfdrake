@@ -1,6 +1,7 @@
 ' Gambas class file
 
 Public Sub Form_Open()
+  Me.Icon = Picture.Load("dnfdrake.svg")   
   Dim $SESSION As String
   Fmain.Enabled = False
   $SESSION = Desktop.Platform
